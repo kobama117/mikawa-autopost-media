@@ -12,7 +12,7 @@ REPO_DIR = os.environ.get('REPO_DIR', '/home/claude/mikawa-autopost-media')
 RAW = 'https://raw.githubusercontent.com/kobama117/mikawa-autopost-media/main/'
 JST = datetime.timezone(datetime.timedelta(hours=9))
 TODAY = datetime.datetime.now(JST).date()
-REUSE_DAYS = 60
+REUSE_DAYS = 30
 
 # 季節の重み（月: {キーワード: 倍率}）。ラッコキーワードの需要調査(2026-11-14)に基づく
 SEASON = {
