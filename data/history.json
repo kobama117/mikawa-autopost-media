@@ -493,5 +493,14 @@
   "images": "carousels/2027-01-01_toyohashi-parks",
   "instagram": "https://www.instagram.com/p/DhowBjLl62q/",
   "threads": "https://www.threads.com/@mikawamesshi117/post/DhowKkEILvv"
+ },
+ {
+  "date": "2027-01-02",
+  "source": "toyohashi",
+  "post_id": 950,
+  "url": "https://toyohashi-info.sakura.ne.jp/950.html",
+  "title": "豊橋の子連れ観光",
+  "format": "info_carousel",
+  "status": "posting"
  }
 ]
